@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Student</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">H</div>
+      <h2>HOSTEL MANAGEMENT</h2>
+    </div>
+
+    <div class="menu">
+      <a href="dashboard.html" class="menu-item">
+        <span class="icon">🏠</span> Dashboard
+      </a>
+
+      <p class="menu-title">FEATURES</p>
+
+      <a href="register.html" class="menu-item active">
+        <span class="icon">👤</span> Register Student
+      </a>
+
+      <a href="view-student.html" class="menu-item">
+        <span class="icon">📄</span> View Student Acc.
+      </a>
+
+      <a href="book-hostel.html" class="menu-item">
+        <span class="icon">🏨</span> Book Hostel
+      </a>
+
+      <a href="hostel-students.html" class="menu-item">
+        <span class="icon">👥</span> Hostel Students
+      </a>
+
+      <a href="manage-rooms.html" class="menu-item">
+        <span class="icon">🛏️</span> Manage Rooms
+      </a>
+
+      <a href="manage-courses.htm" class="menu-item">
+        <span class="icon">📚</span> Manage Courses
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <header class="topbar">
+      <div></div>
+      <div class="profile">
+        <img src="https://i.pravatar.cc/40" alt="profile">
+        <span>Hello, admin</span>
+        <span class="arrow">▼</span>
+      </div>
+    </header>
+
+    <h3 class="page-title">Student Registration Form</h3>
+
+    <form class="form-container">
+
+      <div class="form-card">
+        <label>Registration Number</label>
+        <input type="text" placeholder="Enter Registration Number">
+      </div>
+
+      <div class="form-card">
+        <label>First Name</label>
+        <input type="text" placeholder="Enter First Name">
+      </div>
+
+      <div class="form-card">
+        <label>Middle Name</label>
+        <input type="text" placeholder="Enter Middle Name">
+      </div>
+
+      <div class="form-card">
+        <label>Last Name</label>
+        <input type="text" placeholder="Enter Last Name">
+      </div>
+
+      <div class="form-card">
+        <label>Gender</label>
+        <select>
+          <option>Choose...</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="form-card">
+        <label>Contact Number</label>
+        <input type="text" placeholder="Your Contact">
+      </div>
+
+      <div class="form-card">
+        <label>Email ID</label>
+        <input type="text" value="admin">
+      </div>
+
+      <div class="form-card">
+        <label>Password</label>
+        <input type="password" value="123456">
+      </div>
+
+      <div class="form-card">
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Enter Confirmation Password">
+      </div>
+
+      <div class="buttons">
+        <button type="submit" class="btn register">Register</button>
+        <button type="reset" class="btn reset">Reset</button>
+      </div>
+
+    </form>
+
+    <footer class="footer">
+      © 2026 - Hostel Management System - Developed by <span>CodeAstro</span>
+    </footer>
+
+  </main>
+
+</body>
+</html>

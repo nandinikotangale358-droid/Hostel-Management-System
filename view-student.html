@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Student Accounts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">H</div>
+      <h2>HOSTEL MANAGEMENT</h2>
+    </div>
+
+    <div class="menu">
+      <a href="dashboard.html" class="menu-item">
+        <span class="icon">🏠</span> Dashboard
+      </a>
+
+      <p class="menu-title">FEATURES</p>
+
+      <a href="register.html" class="menu-item">
+        <span class="icon">👤</span> Register Student
+      </a>
+
+      <a href="view-student.html" class="menu-item active">
+        <span class="icon">📄</span> View Student Acc.
+      </a>
+
+      <a href="book-hostel.html" class="menu-item">
+        <span class="icon">🏨</span> Book Hostel
+      </a>
+
+      <a href="hostel-students.html" class="menu-item">
+        <span class="icon">👥</span> Hostel Students
+      </a>
+
+      <a href="manage-rooms.html" class="menu-item">
+        <span class="icon">🛏️</span> Manage Rooms
+      </a>
+
+      <a href="manage-courses.htm" class="menu-item">
+        <span class="icon">📚</span> Manage Courses
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <div></div>
+      <div class="profile">
+        <img src="https://i.pravatar.cc/40" alt="profile">
+        <span>Hello, admin</span>
+      </div>
+    </header>
+
+    <!-- Title -->
+    <h3 class="page-title">View Student Accounts</h3>
+
+    <!-- Table -->
+    <section class="table-box">
+
+      <table class="student-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Reg. No.</th>
+            <th>Student's Name</th>
+            <th>Gender</th>
+            <th>Contact</th>
+            <th>Email</th>
+            <th></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>CA001</td>
+            <td>Terry K. Rodriquez</td>
+            <td>Male</td>
+            <td>1325458888</td>
+            <td>terry@mail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+
+          <tr>
+            <td>2</td>
+            <td>CA002</td>
+            <td>Bruce E. Murphy</td>
+            <td>Male</td>
+            <td>1346565650</td>
+            <td>bruce@mail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+
+          <tr>
+            <td>3</td>
+            <td>CA003</td>
+            <td>Richard J. Summers</td>
+            <td>Male</td>
+            <td>1325658800</td>
+            <td>richards@mail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+
+          <tr>
+            <td>4</td>
+            <td>CA004</td>
+            <td>Ross S. Daniels</td>
+            <td>Male</td>
+            <td>6958545850</td>
+            <td>ross@mail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+
+          <tr>
+            <td>5</td>
+            <td>CA005</td>
+            <td>Colin B Greenwood</td>
+            <td>Male</td>
+            <td>7541112050</td>
+            <td>colin@gmail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+
+          <tr>
+            <td>6</td>
+            <td>CA006</td>
+            <td>Jennifer J. Frye</td>
+            <td>Female</td>
+            <td>7895555544</td>
+            <td>jennifer@mail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+
+          <tr>
+            <td>7</td>
+            <td>CA007</td>
+            <td>Bonnie J. Lamar</td>
+            <td>Female</td>
+            <td>4580001014</td>
+            <td>bonnie@mail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+
+          <tr>
+            <td>8</td>
+            <td>CA008</td>
+            <td>Adam A. Rios</td>
+            <td>Male</td>
+            <td>4785690010</td>
+            <td>adam@mail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+
+          <tr>
+            <td>9</td>
+            <td>CA009</td>
+            <td>Nancy W. Vasquez</td>
+            <td>Female</td>
+            <td>354777770</td>
+            <td>nancy@mail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+
+          <tr>
+            <td>10</td>
+            <td>CA010</td>
+            <td>Jerry A. Burdine</td>
+            <td>Male</td>
+            <td>8520001450</td>
+            <td>jerry@mail.com</td>
+            <td><span class="delete">✖</span></td>
+          </tr>
+        </tbody>
+
+      </table>
+
+    </section>
+
+  </main>
+
+  
+  <!-- Delete Row Script -->
+  <script>
+    document.querySelectorAll(".delete").forEach(btn => {
+      btn.addEventListener("click", function () {
+        if (confirm("Delete this student?")) {
+          this.closest("tr").remove();
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

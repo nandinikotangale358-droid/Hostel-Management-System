@@ -1,0 +1,406 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  background: #f6f8fc;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: white;
+  border-right: 1px solid #ddd;
+  padding: 20px 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  background: #6c63ff;
+  color: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.logo h2 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.menu-title {
+  font-size: 11px;
+  color: gray;
+  margin: 20px 0 10px;
+  font-weight: bold;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  text-decoration: none;
+  color: #555;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.menu-item:hover {
+  background: #eef1ff;
+}
+
+.menu-item.active {
+  background: #6c63ff;
+  color: white;
+}
+
+.icon {
+  font-size: 16px;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px 30px;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.profile img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+.arrow {
+  font-size: 12px;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  height: 60px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 13px;
+  color: #777;
+}
+
+/* Table Section */
+.table-box {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.table-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #555;
+}
+
+.entries select {
+  padding: 4px;
+  margin: 0 5px;
+  border: 1px solid #ccc;
+}
+
+.search input {
+  padding: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+thead {
+  background: #f2f4f8;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9fbff;
+}
+
+tbody tr:hover {
+  background: #eef4ff;
+}
+
+/* Register Page */
+.page-title {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.form-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.form-card {
+  background: white;
+  padding: 18px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.form-card label {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  border-radius: 3px;
+  font-size: 12px;
+  color: #555;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  border: 1px solid #6c63ff;
+}
+
+.buttons {
+  grid-column: span 3;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn {
+  padding: 7px 18px;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  border-radius: 3px;
+  color: white;
+}
+
+.btn.register {
+  background: #28a745;
+}
+
+.btn.reset {
+  background: #dc3545;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 11px;
+  color: gray;
+}
+
+.footer span {
+  color: #007bff;
+  font-weight: bold;
+}
+
+/* Student Table */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.student-table thead {
+  background: #1f2d3d;
+  color: white;
+}
+
+.student-table th {
+  padding: 12px;
+  text-align: left;
+}
+
+.student-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.student-table tbody tr:nth-child(even) {
+  background: #f4f6f9;
+}
+
+.student-table tbody tr:hover {
+  background: #eaf1ff;
+}
+
+/* Delete Icon */
+.delete {
+  color: red;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Booking Form Layout */
+.booking-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+/* Cards */
+.form-card {
+  background: white;
+  padding: 18px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Labels */
+.food-status .option{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* Radio */
+.radio-group {
+  font-size: 13px;
+  color: #555;
+}
+
+.radio-group input {
+  margin-right: 5px;
+}
+
+/* Table Top */
+.table-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+/* Footer */
+.table-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+/* Pagination */
+.pagination button {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.pagination .active {
+  background: #6c63ff;
+  color: white;
+}
+
+/* Add Room Button */
+.add-room-btn {
+  width: 100%;
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-room-btn:hover {
+  background: #218838;
+}
+
+/* Edit Icon */
+.edit {
+  color: blue;
+  cursor: pointer;
+  margin-right: 10px;
+}

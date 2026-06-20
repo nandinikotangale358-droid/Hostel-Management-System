@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: url("images/bg.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Main container center */
+.main-container {
+  width: 90%;
+  max-width: 1100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+
+/* Left section image */
+.left-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-section img {
+  width: 100%;
+  max-width: 450px;
+}
+
+/* Login box */
+.login-box {
+  flex: 1;
+  max-width: 380px;
+  background: white;
+  padding: 40px 30px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* Icon */
+.icon img {
+  width: 50px;
+  margin-bottom: 15px;
+}
+
+/* Heading */
+.login-box h2 {
+  font-size: 28px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Form */
+form {
+  text-align: left;
+}
+
+label {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 5px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+input:focus {
+  border: 1px solid #ff4d6d;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #ff4d6d;
+  border: none;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 5px;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #ff2d55;
+}
+
+/* Back Link */
+.back-link {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #ff4d6d;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive for mobile */
+@media (max-width: 850px) {
+  .main-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .left-section img {
+    max-width: 300px;
+  }
+
+  .login-box {
+    width: 100%;
+  }
+}

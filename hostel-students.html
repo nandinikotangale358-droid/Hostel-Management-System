@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Students</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <div class="logo">
+    <div class="logo-icon">H</div>
+    <h2>HOSTEL MANAGEMENT</h2>
+  </div>
+
+  <div class="menu">
+    <a href="dashboard.html" class="menu-item">🏠 Dashboard</a>
+
+    <p class="menu-title">FEATURES</p>
+
+    <a href="register.html" class="menu-item">👤 Register Student</a>
+    <a href="view-student.html" class="menu-item">📄 View Student Acc.</a>
+    <a href="book-hostel.html" class="menu-item">🏨 Book Hostel</a>
+    <a href="hostel-students.html" class="menu-item active">👥 Hostel Students</a>
+    <a href="manage-rooms.html" class="menu-item">🛏️ Manage Rooms</a>
+    <a href="manage-courses.htm" class="menu-item">📚 Manage Courses</a>
+  </div>
+</aside>
+
+<!-- Main -->
+<main class="main">
+
+  <header class="topbar">
+    <div></div>
+    <div class="profile">
+      <img src="https://i.pravatar.cc/40">
+      <span>Hello, admin</span>
+    </div>
+  </header>
+
+  <h3 class="page-title">Hostel Student Management</h3>
+
+  <div class="table-box">
+
+    <!-- Top controls -->
+    <div class="table-top">
+      <div>
+        Show 
+        <select>
+          <option>10</option>
+          <option>25</option>
+        </select> entries
+      </div>
+
+      <div>
+        Search: <input type="text" id="searchInput">
+      </div>
+    </div>
+
+    <!-- Table -->
+    <table class="student-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Reg. No.</th>
+          <th>Student's Name</th>
+          <th>Room No.</th>
+          <th>Seater</th>
+          <th>Staying From</th>
+          <th>Contact</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody id="studentTable">
+        <tr>
+          <td>1</td><td>11101</td><td>Mary A. Martin</td><td>200</td><td>2</td><td>2021-03-07</td><td>7455558855</td>
+          <td><span class="delete">✖</span></td>
+        </tr>
+
+        <tr>
+          <td>2</td><td>CA003</td><td>Richard J. Summers</td><td>112</td><td>3</td><td>2022-04-04</td><td>1325658800</td>
+          <td><span class="delete">✖</span></td>
+        </tr>
+
+        <tr>
+          <td>3</td><td>CA006</td><td>Jennifer J. Frye</td><td>132</td><td>5</td><td>2022-04-04</td><td>7895555544</td>
+          <td><span class="delete">✖</span></td>
+        </tr>
+
+        <tr>
+          <td>4</td><td>CA002</td><td>Bruce E. Murphy</td><td>269</td><td>2</td><td>2022-05-03</td><td>1346565650</td>
+          <td><span class="delete">✖</span></td>
+        </tr>
+
+        <tr>
+          <td>5</td><td>CA009</td><td>Nancy W. Vasquez</td><td>100</td><td>5</td><td>2022-04-17</td><td>354777770</td>
+          <td><span class="delete">✖</span></td>
+        </tr>
+
+        <tr>
+          <td>6</td><td>CA014</td><td>Liam K. Moore</td><td>310</td><td>1</td><td>2022-04-10</td><td>785441014</td>
+          <td><span class="delete">✖</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Footer -->
+    <div class="table-footer">
+      Showing 1 to 6 of 6 entries
+      <div class="pagination">
+        <button>Previous</button>
+        <button class="active">1</button>
+        <button>Next</button>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- JS -->
+<script>
+/* Search */
+document.getElementById("searchInput").addEventListener("keyup", function() {
+  let value = this.value.toLowerCase();
+  let rows = document.querySelectorAll("#studentTable tr");
+
+  rows.forEach(row => {
+    row.style.display = row.innerText.toLowerCase().includes(value) ? "" : "none";
+  });
+});
+
+/* Delete */
+document.querySelectorAll(".delete").forEach(btn => {
+  btn.onclick = () => btn.closest("tr").remove();
+});
+</script>
+
+</body>
+</html>

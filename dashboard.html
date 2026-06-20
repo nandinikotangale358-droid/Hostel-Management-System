@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">H</div>
+      <h2>HOSTEL MANAGEMENT</h2>
+    </div>
+
+    <div class="menu">
+      <a href="dashboard.html" class="menu-item active">
+        <span class="icon">🏠</span>
+        Dashboard
+      </a>
+
+      <p class="menu-title">FEATURES</p>
+
+      <a href="register.html" class="menu-item">
+        <span class="icon">👤</span>
+        Register Student
+      </a>
+
+      <a href="view-student.html" class="menu-item">
+        <span class="icon">📄</span>
+        View Student Acc.
+      </a>
+
+      <a href="book-hostel.html" class="menu-item">
+        <span class="icon">🏨</span>
+        Book Hostel
+      </a>
+
+      <a href="hostel-students.html" class="menu-item">
+        <span class="icon">👥</span>
+        Hostel Students
+      </a>
+
+      <a href="manage-rooms.html" class="menu-item">
+        <span class="icon">🛏️</span>
+        Manage Rooms
+      </a>
+
+      <a href="manage-courses.htm" class="menu-item">
+        <span class="icon">📚</span>
+        Manage Courses
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <header class="topbar">
+      <div></div>
+      <div class="profile">
+        <img src="https://i.pravatar.cc/40" alt="profile">
+        <span>Hello, admin</span>
+        <span class="arrow">▼</span>
+      </div>
+    </header>
+
+    <!-- Cards -->
+    <section class="cards">
+      <div class="card"><p class="card-title">Registered Students</p></div>
+      <div class="card"><p class="card-title">Total Rooms</p></div>
+      <div class="card"><p class="card-title">Booked Rooms</p></div>
+      <div class="card"><p class="card-title">Featured Courses</p></div>
+    </section>
+
+    <!-- Table -->
+    <section class="table-box">
+      <div class="table-top">
+        <div class="entries">
+          Show
+          <select>
+            <option>10</option>
+            <option>25</option>
+            <option>50</option>
+          </select>
+          entries
+        </div>
+
+        <div class="search">
+          Search:
+          <input type="text">
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Student's Email</th>
+            <th>Last Activity</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr><td>1</td><td>liamoore@mail.com</td><td>2022-04-03 08:51:34</td></tr>
+          <tr><td>2</td><td>liamoore@mail.com</td><td>2022-04-03 08:48:35</td></tr>
+          <tr><td>3</td><td>nancy@mail.com</td><td>2022-04-03 08:00:46</td></tr>
+          <tr><td>4</td><td>bruce@mail.com</td><td>2022-04-03 07:44:31</td></tr>
+          <tr><td>5</td><td>jennifer@mail.com</td><td>2022-04-03 07:34:17</td></tr>
+          <tr><td>6</td><td>jennifer@mail.com</td><td>2022-04-03 07:32:09</td></tr>
+          <tr><td>7</td><td>richards@mail.com</td><td>2022-04-03 06:15:00</td></tr>
+          <tr><td>8</td><td>ross@mail.com</td><td>2022-04-02 09:52:47</td></tr>
+          <tr><td>9</td><td>colin@gmail.com</td><td>2022-04-02 09:01:31</td></tr>
+          <tr><td>10</td><td>colin@gmail.com</td><td>2021-12-12 07:31:50</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+</body>
+</html>
